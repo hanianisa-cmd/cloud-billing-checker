@@ -3,6 +3,12 @@
 I built this project to answer a billing analyst’s question: given a customer’s contract rate and recorded usage, is the invoice ready to send?
 
 I tracked the work in a Jira Scrum sprint under story CBC-1, built the checker with Claude, and tested it against four sample invoices I prepared in Excel.
+## Project screenshots
+
+<img width="711" height="625" alt="image" src="https://github.com/user-attachments/assets/ba2cc3e7-2293-4334-b578-b92aa5a0efb9" />
+
+<img width="854" height="415" alt="image" src="https://github.com/user-attachments/assets/c2998c3c-0aee-4f63-9ce1-ee5ddfe688c8" />
+
 
 ## Billing rule
 
