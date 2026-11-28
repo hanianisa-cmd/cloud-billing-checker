@@ -1,0 +1,5 @@
+﻿invoice_id;base_fee;extra_units;unit_price;invoiced_amount
+INV-001;1000;600;0.50;1800
+INV-002;1000;600;0.50;1300
+INV-003;1000;;0.50;1000
+INV-004;1000;0;0.50;1000
